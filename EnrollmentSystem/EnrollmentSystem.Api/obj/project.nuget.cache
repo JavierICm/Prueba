@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "lrLlkFIPPLM=",
+  "success": true,
+  "projectFilePath": "E:\\Codigo Fuente\\DEMO\\Prueba\\EnrollmentSystem\\EnrollmentSystem.Api\\EnrollmentSystem.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Javier\\.nuget\\packages\\masstransit\\9.0.0-develop.37\\masstransit.9.0.0-develop.37.nupkg.sha512",
+    "C:\\Users\\Javier\\.nuget\\packages\\masstransit.abstractions\\9.0.0-develop.37\\masstransit.abstractions.9.0.0-develop.37.nupkg.sha512",
+    "C:\\Users\\Javier\\.nuget\\packages\\masstransit.rabbitmq\\9.0.0-develop.37\\masstransit.rabbitmq.9.0.0-develop.37.nupkg.sha512",
+    "C:\\Users\\Javier\\.nuget\\packages\\rabbitmq.client\\7.2.0\\rabbitmq.client.7.2.0.nupkg.sha512"
+  ],
+  "logs": []
+}
