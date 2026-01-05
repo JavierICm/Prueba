@@ -4,24 +4,24 @@ var builder = WebApplication.CreateBuilder(args);
 
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
 
-builder.Services.AddMassTransit(x =>
-{
-    x.UsingRabbitMq((context, cfg) =>
-    {
-        var rabbitHost = builder.Configuration["RabbitMq:Host"];
-        var rabbitVirtualHost = builder.Configuration["RabbitMq:VirtualHost"];
-        var rabbitUser = builder.Configuration["RabbitMq:Authenticate:Username"];
-        var rabbitPass = builder.Configuration["RabbitMq:Authenticate:Password"];
+//builder.Services.AddMassTransit(x =>
+//{
+//    x.UsingRabbitMq((context, cfg) =>
+//    {
+//        var rabbitHost = builder.Configuration["RabbitMq:Host"];
+//        var rabbitVirtualHost = builder.Configuration["RabbitMq:VirtualHost"];
+//        var rabbitUser = builder.Configuration["RabbitMq:Authenticate:Username"];
+//        var rabbitPass = builder.Configuration["RabbitMq:Authenticate:Password"];
 
-        cfg.Host(rabbitHost, rabbitVirtualHost, h =>
-        {
-            h.Username(rabbitUser);
-            h.Password(rabbitPass);
-        });
+//        cfg.Host(rabbitHost, rabbitVirtualHost, h =>
+//        {
+//            h.Username(rabbitUser);
+//            h.Password(rabbitPass);
+//        });
 
-        cfg.ConfigureEndpoints(context);
-    });
-});
+//        cfg.ConfigureEndpoints(context);
+//    });
+//});
 
 var app = builder.Build();
 
